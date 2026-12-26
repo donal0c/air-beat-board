@@ -1,16 +1,21 @@
 # Air Beat Board
 
-Air Beat Board is a browser-based musical instrument built around a tactile 5-row by 8-column sequencer. It turns a wooden tabletop-style board into a playable rhythm and sample device with procedural sounds, local sample import, and row controls.
+[Play the board](https://temboclone.vercel.app)
 
-The app is deliberately static: no framework, no package manager, no build step. Open it from a local web server and it runs in the browser.
+Tap a wooden tile to put a sound in the loop. Each of the eight columns holds two sixteenth notes, so you can place a hit on either half or both. Five rows give you a kick, snare, hat, percussion and bass.
 
-## Screenshots
+![Air Beat Board with the five instrument rows and playback controls](assets/screenshots/desktop-board.png)
 
-![Air Beat Board desktop workspace](assets/screenshots/desktop-board.png)
+Start with a groove, change one row and save the variation in another slot. Switch patterns while the loop runs and the new one comes in on the next bar. You can also drop in your own sounds from the device.
 
-![Air Beat Board playable board detail](assets/screenshots/instrument-panel.png)
+<details>
+<summary>Board detail and phone layout</summary>
 
-![Air Beat Board on a phone](assets/screenshots/phone.png)
+![Tile controls up close](assets/screenshots/instrument-panel.png)
+
+![Phone layout](assets/screenshots/phone.png)
+
+</details>
 
 ## What It Does
 
